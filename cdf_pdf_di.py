@@ -1,6 +1,6 @@
 import streamlit as st
 import numpy as np
-import sympy 
+import sympy as sympy
 import pandas as pd
 import plotly.express as PAX_FORMAT
 st.title("CDF's Derivative : PDF")
