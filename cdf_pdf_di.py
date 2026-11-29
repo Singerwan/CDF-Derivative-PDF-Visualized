@@ -1,7 +1,7 @@
 import streamlit as st
 import numpy as np
 import pandas as pd
-import plotly.express as PAX_FORMAT
+import plotly.express as px
 st.title("CDF's Derivative : PDF")
 import matplotlib.pyplot as plt
 
