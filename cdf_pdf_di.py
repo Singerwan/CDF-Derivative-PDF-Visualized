@@ -1,11 +1,9 @@
 import streamlit as st
 import numpy as np
-import sympy as sympy
 import pandas as pd
 import plotly.express as PAX_FORMAT
 st.title("CDF's Derivative : PDF")
 import matplotlib.pyplot as plt
-
 
 
 # Create a histogram using Matplotlib
@@ -17,6 +15,10 @@ x=np.linspace(0,6,1000)
 plt.figure(figsize=(18,9))
 y1=x/18
 y2=x**2/36
+
+df=pd.DataFrame({"X_input":x,"Y1_Oupt_PDF":y1,"Y2_Outpu_CDF":y2})
+st.dataframe(df)
+
 ax.set_ylim(0,1.1)
 ax.set_xlim(0,8)
 ax.set_yticks(np.arange(0,1.1,0.05))
