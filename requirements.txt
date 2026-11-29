@@ -1,5 +1,4 @@
 streamlit
 numpy 
-sympy 
 pandas 
-matplotlib.pyplot
+matplotlib
