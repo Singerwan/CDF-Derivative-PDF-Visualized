@@ -1,11 +1,9 @@
 import streamlit as st
 import numpy as np
 import pandas as pd
-import plotly.express as px
-st.title("CDF's Derivative : PDF")
 import matplotlib.pyplot as plt
 
-
+st.title("CDF's Derivative : PDF")
 # Create a histogram using Matplotlib
 fig, ax = plt.subplots()
 # ax.hist(data, bins=20, color='skyblue', edgecolor='black')
